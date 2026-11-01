@@ -1,4 +1,4 @@
-# University of Sheffield (university-of-sheffield)
+# University of Sheffield
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,87 +64,162 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The University of Sheffield is a public research university in Sheffield, United Kingdom, and a member of the Russell Group. This repository catalogs its public developer and API footprint as an APIs.json provider profile, with the **operator** of every surface settled before anything was saved.
+The University of Sheffield is a public research university in Sheffield, United Kingdom, and a member of the Russell Group. Its programmable footprint is small, decentralised and mostly indirect, and this profile says so rather than padding it. There is no central developer portal, no API gateway, no self-service key issuance and no documented course, timetable or student-information API. What the institution genuinely operates is one first-party research API — the Sheffield Solar API at api.solar.sheffield.ac.uk, which publishes its own OpenAPI 3.1 document and serves keyless PV_Live estimates of GB solar generation — and its own Shibboleth SAML identity provider at idp.shef.ac.uk, the authentication surface through which every bought platform is reached. Everything else that looks like a Sheffield API is a vendor's contract running under Sheffield's name: ORDA is figshare, White Rose Research Online and White Rose eTheses Online are EPrints instances shared with Leeds and York, and library discovery is Ex Libris Primo. Those are recorded here as tenant relationships, which they are, and not as Sheffield engineering, which they are not.
 
-Sheffield's programmable footprint is small and mostly indirect. There is no central developer portal, no API gateway, no self-service key issuance, and no documented course, timetable or student-information API. What the institution genuinely operates is one first-party research API — the **Sheffield Solar API**, which publishes its own OpenAPI 3.1 document and serves keyless PV_Live estimates of GB solar generation — and its own **Shibboleth SAML identity provider**. Everything else that looks like a Sheffield API is a vendor's contract running under Sheffield's name.
+**Areas:** University · Higher Education · Education · United Kingdom · Russell Group · Research Data · Open Access · OAI-PMH · Identity Federation · Solar Energy · Energy Data · Research Computing
 
-- APIs.json: https://raw.githubusercontent.com/api-evangelist/university-of-sheffield/refs/heads/main/apis.yml
-- Run with Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=university-of-sheffield-api-evangelist&utm_content=repo
+## University of Sheffield on APIs.io
 
-## Type
+Everything profiled for University of Sheffield is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/university-of-sheffield/](https://apis.io/providers/university-of-sheffield/)** — or go straight to one of the APIs or properties below.
 
-- University / Public Research University / Producer / Public
+### APIs (14)
 
-## Tags
+- [University of Sheffield Shibboleth Identity Provider](https://apis.io/apis/university-of-sheffield/shibboleth-idp/) — The institution's own SAML 2.0 identity provider, entityID https://idp.shef.ac.uk/shibboleth, serving live Shibboleth metadata from Sheffield's own domain.…
+- [ORDA — Online Research Data (figshare tenant)](https://apis.io/apis/university-of-sheffield/orda/) — ORDA is the University of Sheffield's research data repository at orda.shef.ac.uk. The records, the DOIs and the curation are Sheffield's; the platform and…
+- [White Rose Research Online OAI-PMH](https://apis.io/apis/university-of-sheffield/wrro-oai/) — White Rose Research Online is the shared open-access outputs repository of the Universities of Leeds, Sheffield and York, running on EPrints and…
+- [White Rose eTheses Online OAI-PMH](https://apis.io/apis/university-of-sheffield/wreo-oai/) — White Rose eTheses Online is the shared electronic theses repository of the same three universities, running on EPrints. Its OAI-PMH 2.0 interface…
+- [University of Sheffield Admin API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-admin-api/) — The admin API from University of Sheffield — 7 operation(s) for admin.
+- [University of Sheffield API Auth API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-api-auth-api/) — The api-auth API from University of Sheffield — 3 operation(s) for api-auth.
+- [University of Sheffield Auth API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-auth-api/) — The auth API from University of Sheffield — 6 operation(s) for auth.
+- [University of Sheffield Health API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-health-api/) — The health API from University of Sheffield — 2 operation(s) for health.
+- [University of Sheffield Metrics API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-metrics-api/) — The metrics API from University of Sheffield — 1 operation(s) for metrics.
+- [University of Sheffield Pvforecast API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-pvforecast-api/) — PV_Forecast API endpoints.
+- [University of Sheffield Pvlive API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-pvlive-api/) — PV_Live API endpoints.
+- [University of Sheffield Pvlive Eu API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-pvlive-eu-api/) — PV_Live EU API endpoints.
+- [University of Sheffield User API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-user-api/) — The User API from University of Sheffield — 7 operation(s) for user.
+- [University of Sheffield Users API](https://apis.io/apis/university-of-sheffield/university-of-sheffield-users-api/) — The users API from University of Sheffield — 2 operation(s) for users.
 
-University, Higher Education, Education, United Kingdom, Russell Group, Research Data, Open Access, OAI-PMH, Identity Federation, Solar Energy, Energy Data, Research Computing
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Every entry carries an `x-operator`: `institution` means Sheffield runs the thing the contract describes; `tenant` means Sheffield's data on a vendor's platform, where the relationship is real but the engineering is not Sheffield's.
+#### JSON Schema (2)
 
-- **Sheffield Solar API** — `x-operator: institution`. Sheffield's own research API, built and run by the Sheffield Solar group in Physics and Astronomy. PV_Live (near-real-time and historical GB solar PV generation by GSP and PES region), PV_Live_EU (European NUTS regions) and PV_Forecast (day-ahead). PV_Live reads are keyless and answered 200 on probe; PV_Forecast returns 401 without a registered `X-User-Id` header. Publishes its own OpenAPI 3.1 at https://api.solar.sheffield.ac.uk/openapi.json — Docs: https://www.solar.sheffield.ac.uk/api/
-- **University of Sheffield Shibboleth Identity Provider** — `x-operator: institution`. Live SAML 2.0 metadata, entityID `https://idp.shef.ac.uk/shibboleth`, served from Sheffield's own domain. Machine-readable, institution-operated by definition, and the access path through which affiliates reach every bought platform. Metadata: https://idp.shef.ac.uk/idp/shibboleth
-- **ORDA — Online Research Data** — `x-operator: tenant`. Sheffield's research data repository on figshare. Sheffield's records and DataCite DOIs (provider `ooki`, client `bl.shef`); figshare's platform and API contract. No spec is saved here on purpose. Portal: https://orda.shef.ac.uk/
-- **White Rose Research Online OAI-PMH** — `x-operator: tenant`. Shared open-access EPrints repository (Leeds, Sheffield, York). OAI-PMH 2.0, thirteen metadata formats including `oai_dc_orcid`. Endpoint: https://eprints.whiterose.ac.uk/cgi/oai2
-- **White Rose eTheses Online OAI-PMH** — `x-operator: tenant`. Shared electronic theses EPrints repository. OAI-PMH 2.0. Endpoint: https://etheses.whiterose.ac.uk/cgi/oai2
+The data models the API reads and writes.
 
-## Domain standard conformance (Kin Score `education` regime)
+- [PVLiveGenerationRow](https://apis.io/schemas/university-of-sheffield/university-of-sheffield-pvlive-generation-row/)
+- [SheffieldSolarTabularResponse](https://apis.io/schemas/university-of-sheffield/university-of-sheffield-pvlive-response/)
 
-Probed 2026-08-30, reward-only, evidence in `conformance/`:
+#### JSON-LD (1)
 
-| Standard | Conformant | Operator | Evidence |
-|---|---|---|---|
-| shibboleth | yes | institution | `EntityDescriptor@entityID` at https://idp.shef.ac.uk/idp/shibboleth |
-| saml | yes | institution | SAML 2.0 SSO/SLO bindings in the same metadata |
-| oai-pmh | yes | tenant | `Identify` 200 on both White Rose endpoints, protocolVersion 2.0 |
-| orcid | yes | tenant | `oai_dc_orcid` in WRRO `ListMetadataFormats` |
-| datacite | yes | tenant | DataCite provider `ooki`, client `bl.shef` |
+Linked-data contexts for the provider's vocabulary.
 
-Not found: scim, lti, oneroster, ed-fi, caliper, qti, crossref.
+- [University Of Sheffield Context](https://apis.io/jsonld/university-of-sheffield/university-of-sheffield-context/)
 
-## Plans
+#### Vocabulary (1)
 
-- plans/university-of-sheffield-plans-pricing.yml
+The provider's domain terms, defined.
 
-## Rate Limits
+- [University of Sheffield Research Data API Vocabulary](https://apis.io/vocabularies/university-of-sheffield/university-of-sheffield-vocabulary/)
 
-- rate-limits/university-of-sheffield-rate-limits.yml
+#### Examples (4)
 
-## FinOps
+Example requests and responses.
 
-- finops/university-of-sheffield-finops.yml
+- [University Of Sheffield Pvforecast Auth Required Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvforecast-auth-required-example/)
+- [University Of Sheffield Pvlive Gsp Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-gsp-example/)
+- [University Of Sheffield Pvlive Peakgeneration Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-peakgeneration-example/)
+- [University Of Sheffield Pvlive Pes List Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-pes-list-example/)
 
-## Timestamps
+#### Governance rules (1)
 
-- Created: 2026-06-03
-- Modified: 2026-08-30
+Spectral rulesets for the provider's contracts.
 
-## Common Properties
+- [University of Sheffield API Rules](https://apis.io/rules/university-of-sheffield/university-of-sheffield-rules/)
 
-- Website: https://www.sheffield.ac.uk/
-- API Reference: https://api.solar.sheffield.ac.uk/redoc
-- Identity Federation: https://idp.shef.ac.uk/idp/shibboleth
-- Research Repository: https://orda.shef.ac.uk/
-- Library Catalog: https://find.shef.ac.uk/
-- Research Computing: https://docs.hpc.shef.ac.uk/en/latest/
-- GitHub: https://github.com/SheffieldUni
-- SourceCode (RSE/IT): https://github.com/rcgsheffield · https://github.com/RSE-Sheffield · https://github.com/SheffieldSolar
-- LinkedIn: https://www.linkedin.com/school/university-of-sheffield/
-- Twitter: https://twitter.com/sheffielduni
+#### Security (2)
 
-## Attribution correction, 2026-08-30
+Authentication, trust centre, and vulnerability disclosure.
 
-This profile was rebuilt under the API Evangelist university pipeline. The 2026-06-03 profile had saved **figshare's own contract** under Sheffield's slug: `openapi/_original/university-of-sheffield-orda.yaml` declared `info.title: Figshare API`, `contact: Figshare Support` and `servers: [https://api.figshare.com/v2]`. It had been split into ten per-tag specs and registered as eleven `apis[]` entries — eleven times the apparent footprint, for one vendor document that eleven other universities in this cohort also ship.
+- [University Of Sheffield Authentication](https://apis.io/security/university-of-sheffield/university-of-sheffield-authentication/)
+- [University Of Sheffield Domain Security](https://apis.io/security/university-of-sheffield/university-of-sheffield-domain-security/)
 
-Ten contracts, their figshare source document, and thirty-six derived artifacts (schemas, structures, examples, rulesets, vocabulary, JSON-LD context, Postman/OpenCollection collections, scopes, authentication and capability edges) were removed, because everything derived from a vendor contract inherits its provenance. The ORDA relationship was **kept** and relabelled `tenant` — it is a real institutional fact, and deleting it to avoid the misattribution would have been the opposite error.
+#### OAuth scopes (1)
 
-**Expect this repository's Kin Score to fall.** It should. The old number was largely figshare's.
+The permissions the API asks for.
 
-## Notes
+- [University Of Sheffield Scopes](https://apis.io/scopes/university-of-sheffield/university-of-sheffield-scopes/)
 
-Probed 2026-08-30. `api.sheffield.ac.uk`, `data.sheffield.ac.uk`, `shib.sheffield.ac.uk` and `sso.sheffield.ac.uk` do not resolve. `llms.txt` and `.well-known/security.txt` return 404 on the main site. ORDA's own OAI-PMH endpoint is live but returns a Cloudflare 202 bot challenge to scripted clients, so its `Identify` response could not be read — a block on us, not a gap in Sheffield. `/health/live` and `/health/ready` are declared in the Sheffield Solar OpenAPI but return an nginx 404 at the public edge; recorded as contract drift in `lifecycle/`. No endpoints were fabricated.
+#### Plans and pricing (1)
 
-## Maintainers
+Published plans, tiers and prices.
 
-- Kin Lane — kin@apievangelist.com
+- [University Of Sheffield Plans Pricing](https://apis.io/plans/university-of-sheffield/university-of-sheffield-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [University Of Sheffield Rate Limits](https://apis.io/rate-limits/university-of-sheffield/university-of-sheffield-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [University Of Sheffield Finops](https://apis.io/finops/university-of-sheffield/university-of-sheffield-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.sheffield.ac.uk/)
+- [Documentation](https://www.solar.sheffield.ac.uk/api/)
+- [API reference](https://api.solar.sheffield.ac.uk/redoc)
+- [Support](https://api.solar.sheffield.ac.uk/pvlive/contact)
+- [Blog](https://sheffield.ac.uk/news)
+- [Terms of service](https://www.sheffield.ac.uk/terms-and-conditions)
+- [Privacy policy](https://www.sheffield.ac.uk/privacy)
+- [GitHub](https://github.com/SheffieldUni)
+
+## API Evangelist rating
+
+**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 46.2 |
+| Contract governance | 11.4 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 26.3 |
+
+**Agent readiness 24.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 34.3** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/university-of-sheffield/](https://apis.io/providers/university-of-sheffield/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for University of Sheffield: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/university-of-sheffield/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
