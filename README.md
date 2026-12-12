@@ -93,6 +93,12 @@ Everything profiled for University of Sheffield is published on APIs.io rather t
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [University of Sheffield Agentic Access](https://apis.io/agentic-access/university-of-sheffield/university-of-sheffield-agentic-access/)
+
 #### JSON Schema (2)
 
 The data models the API reads and writes.
@@ -116,10 +122,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [University Of Sheffield Pvforecast Auth Required Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvforecast-auth-required-example/)
-- [University Of Sheffield Pvlive Gsp Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-gsp-example/)
-- [University Of Sheffield Pvlive Peakgeneration Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-peakgeneration-example/)
-- [University Of Sheffield Pvlive Pes List Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-pes-list-example/)
+- [University of Sheffield Pvforecast Auth Required Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvforecast-auth-required-example/)
+- [University of Sheffield Pvlive Gsp Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-gsp-example/)
+- [University of Sheffield Pvlive Peakgeneration Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-peakgeneration-example/)
+- [University of Sheffield Pvlive Pes List Example](https://apis.io/examples/university-of-sheffield/university-of-sheffield-pvlive-pes-list-example/)
 
 #### Governance rules (1)
 
@@ -131,32 +137,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [University Of Sheffield Authentication](https://apis.io/security/university-of-sheffield/university-of-sheffield-authentication/)
-- [University Of Sheffield Domain Security](https://apis.io/security/university-of-sheffield/university-of-sheffield-domain-security/)
+- [University of Sheffield Authentication](https://apis.io/security/university-of-sheffield/university-of-sheffield-authentication/)
+- [University of Sheffield Domain Security](https://apis.io/security/university-of-sheffield/university-of-sheffield-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [University Of Sheffield Scopes](https://apis.io/scopes/university-of-sheffield/university-of-sheffield-scopes/)
+- [University of Sheffield Scopes](https://apis.io/scopes/university-of-sheffield/university-of-sheffield-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [University Of Sheffield Plans Pricing](https://apis.io/plans/university-of-sheffield/university-of-sheffield-plans-pricing/)
+- [University of Sheffield Plans Pricing](https://apis.io/plans/university-of-sheffield/university-of-sheffield-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [University Of Sheffield Rate Limits](https://apis.io/rate-limits/university-of-sheffield/university-of-sheffield-rate-limits/)
+- [University of Sheffield Rate Limits](https://apis.io/rate-limits/university-of-sheffield/university-of-sheffield-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [University Of Sheffield Finops](https://apis.io/finops/university-of-sheffield/university-of-sheffield-finops/)
+- [University of Sheffield Finops](https://apis.io/finops/university-of-sheffield/university-of-sheffield-finops/)
 
 ## Where to find this API
 
@@ -170,19 +176,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://www.sheffield.ac.uk/terms-and-conditions)
 - [Privacy policy](https://www.sheffield.ac.uk/privacy)
 - [GitHub](https://github.com/SheffieldUni)
+- [Status](https://api.solar.sheffield.ac.uk/pvlive/uptime)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 46.2 |
+| Contract quality | 56.7 |
 | Contract governance | 11.4 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 26.3 |
+| Access clarity | 34.0 |
 
 **Agent readiness 24.4** — agent-aware
 
@@ -207,8 +214,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Education & Research
+**Regulatory alignment 28.4** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/university-of-sheffield/](https://apis.io/providers/university-of-sheffield/).
 
