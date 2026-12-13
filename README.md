@@ -170,6 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.sheffield.ac.uk/)
 - [Documentation](https://www.solar.sheffield.ac.uk/api/)
+- [Getting started](https://docs.hpc.shef.ac.uk/en/latest/quickstart/index.html)
 - [API reference](https://api.solar.sheffield.ac.uk/redoc)
 - [Support](https://api.solar.sheffield.ac.uk/pvlive/contact)
 - [Blog](https://sheffield.ac.uk/news)
